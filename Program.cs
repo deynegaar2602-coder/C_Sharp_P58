@@ -11,12 +11,19 @@ namespace C_Sharp_P58             // Простори імен групують 
             Console.InputEncoding = Encoding.UTF8;
 
             Console.WriteLine("Платформа Microsoft.Net та мова програмування C#");
+            Console.WriteLine("Передано параметри: ");
+            foreach (String arg in args)
+            {
+                Console.WriteLine(arg);
+            }
             //new Intro.VarsTypes().Run();    // Видаляти об'єкти немає потреби,
             // за це відповідає окремий модуль платформи - GC Garbage Collector
             //new Intro.Arrays().Run();
             //new Intro.Strings().Run();
             //new Types.Classes().Demo();
-            new Types.Pract1().Start();
+            //new Types.Pract1().Start();
+            //new Intro.Exceptions().Run();
+            new Types.Pract2().Start();
         }
     }
 }

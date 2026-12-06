@@ -11,11 +11,11 @@ namespace C_Sharp_P58             // Простори імен групують 
             Console.InputEncoding = Encoding.UTF8;
 
             Console.WriteLine("Платформа Microsoft.Net та мова програмування C#");
-            Console.WriteLine("Передано параметри: ");
-            foreach (String arg in args)
-            {
-                Console.WriteLine(arg);
-            }
+            //Console.WriteLine("Передано параметри: ");
+            //foreach (String arg in args)
+            //{
+            //    Console.WriteLine(arg);
+            //}
             //new Intro.VarsTypes().Run();    // Видаляти об'єкти немає потреби,
             // за це відповідає окремий модуль платформи - GC Garbage Collector
             //new Intro.Arrays().Run();
@@ -23,7 +23,12 @@ namespace C_Sharp_P58             // Простори імен групують 
             //new Types.Classes().Demo();
             //new Types.Pract1().Start();
             //new Intro.Exceptions().Run();
-            new Types.Pract2().Start();
+            //new Types.Pract2().Start();
+            //new Types.Structures().Run();
+            //new Types.Pract3().Run();
+            //new Types.Operators().Run();
+            new Types.Pract4().Run();
+
         }
     }
 }
@@ -58,6 +63,4 @@ namespace C_Sharp_P58             // Простори імен групують 
  CLR - Common Language Runtime - середовище виконання (спільне для різних мов)
  JIT - Just In Time Compiller - компілятор виконання (перетворювач IL коду до процесорного)
  FCL - Framework Class Library - набір бібліотек класів для використання у програмах .NET
-
-
 */
